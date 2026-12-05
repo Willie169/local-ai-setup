@@ -91,6 +91,8 @@ torchcodec
 
 ./flash_attn-2.8.3+cu130torch2.13-cp313-cp313-linux_x86_64.whl
 
+comfyui-manager
+
 -r ../requirements.txt
 EOF
     for repo in "${repos[@]}"; do
@@ -140,6 +142,21 @@ _download(_MODELS["small"], str(Path("~/ComfyUI-models/whisper").expanduser()), 
     ln -sf ~/ComfyUI-models/Wan_2.1_ComfyUI_repackaged/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors ~/ComfyUI/models/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors
     hf download Comfy-Org/Wan_2.1_ComfyUI_repackaged split_files/vae/wan_2.1_vae.safetensors --local-dir ~/ComfyUI-models/Wan_2.1_ComfyUI_repackaged
     ln -sf ~/ComfyUI-models/Wan_2.1_ComfyUI_repackaged/split_files/vae/wan_2.1_vae.safetensors ~/ComfyUI/models/vae/wan_2.1_vae.safetensors
+    cat >~/.config/systemd/user/comfyui.service <<EOF
+[Unit]
+Description=ComfyUI
+
+[Service]
+WorkingDirectory=$HOME/ComfyUI
+ExecStart=$HOME/conda/envs/comfyui/bin/python main.py --use-flash-attention --enable-manager
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target
+EOF
+    systemctl --user daemon-reload
+    systemctl --user enable --now comfyui
   )
 }
 

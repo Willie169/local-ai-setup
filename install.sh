@@ -40,18 +40,3 @@ pi install npm:@danielmeneses/pi-llama-swap
 conda create -n comfyui python=3.13 -y
 git clone https://github.com/Comfy-Org/ComfyUI.git
 _update_comfyui
-cat >~/.config/systemd/user/comfyui.service <<EOF
-[Unit]
-Description=ComfyUI
-
-[Service]
-WorkingDirectory=$HOME/ComfyUI
-ExecStart=$HOME/conda/envs/comfyui/bin/python main.py --use-flash-attention
-Restart=always
-RestartSec=5
-
-[Install]
-WantedBy=default.target
-EOF
-systemctl --user daemon-reload
-systemctl --user enable --now comfyui
