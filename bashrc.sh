@@ -79,11 +79,15 @@ _update_comfyui() {
     )
     test -f ~/ComfyUI/user/flash_attn-2.8.3+cu130torch2.13-cp313-cp313-linux_x86_64.whl || wget --tries=100 --retry-connrefused --waitretry=5 -O ~/ComfyUI/user/flash_attn-2.8.3+cu130torch2.13-cp313-cp313-linux_x86_64.whl https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.47/flash_attn-2.8.3+cu130torch2.13-cp313-cp313-linux_x86_64.whl
     cat >~/ComfyUI/user/requirements.txt <<EOF
+--index-url https://pypi.org/simple
+--extra-index-url https://download.pytorch.org/whl/cu130
+
+pyyaml
+
 torch>=2.13.0,<2.14.0
 torchvision
 torchaudio
 torchcodec
---index-url https://download.pytorch.org/whl/cu130
 
 ./flash_attn-2.8.3+cu130torch2.13-cp313-cp313-linux_x86_64.whl
 
