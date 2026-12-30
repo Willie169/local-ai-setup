@@ -122,6 +122,8 @@ EOF
     ln -sf ~/ComfyUI-models/ace_step_1.5_ComfyUI_files/checkpoints/ace_step_1.5_turbo_aio.safetensors ~/ComfyUI/models/checkpoints/ace_step_1.5_turbo_aio.safetensors
     hf download Comfy-Org/YuE2 checkpoints/yue2_3b_int8_convrot.safetensors --local-dir ~/ComfyUI-models/YuE2
     ln -sf ~/ComfyUI-models/YuE2/checkpoints/yue2_3b_int8_convrot.safetensors ~/ComfyUI/models/checkpoints/yue2_3b_int8_convrot.safetensors
+    hf download Comfy-Org/YuE2 checkpoints/sheetsage2_bf16.safetensors --local-dir ~/ComfyUI-models/YuE2
+    ln -sf ~/ComfyUI-models/YuE2/checkpoints/sheetsage2_bf16.safetensors ~/ComfyUI/models/checkpoints/sheetsage2_bf16.safetensors
     mkdir -p ~/ComfyUI/models/Qwen3-TTS
     hf download Qwen/Qwen3-TTS-Tokenizer-12Hz --local-dir ~/ComfyUI-models/Qwen3-TTS-Tokenizer-12Hz
     ln -sf ~/ComfyUI-models/Qwen3-TTS-Tokenizer-12Hz ~/ComfyUI/models/Qwen3-TTS/Qwen3-TTS-Tokenizer-12Hz
