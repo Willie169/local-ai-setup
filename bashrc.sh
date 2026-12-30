@@ -125,6 +125,10 @@ EOF
     ln -sf ~/ComfyUI-models/YuE2-3B/model.safetensors ~/ComfyUI/models/diffusion_models/yue2_model.safetensors
     hf download m-a-p/YuE2-Vae model.safetensors --local-dir ~/ComfyUI-models/YuE2-Vae
     ln -sf ~/ComfyUI-models/YuE2-Vae/model.safetensors ~/ComfyUI/models/vae/yue2_vae.safetensors
+    hf download m-a-p/SheetSage2 model.safetensors --local-dir ~/ComfyUI-models/SheetSage2
+    ln -sf ~/ComfyUI-models/SheetSage2/model.safetensors ~/ComfyUI/models/clip/sheetsage2.safetensors
+    hf download m-a-p/MERT-v2-FullSong model.safetensors --local-dir ~/ComfyUI-models/MERT-v2-FullSong
+    ln -sf ~/ComfyUI-models/MERT-v2-FullSong/model.safetensors ~/ComfyUI/models/clip/mert2_model.safetensors
     mkdir -p ~/ComfyUI/models/Qwen3-TTS
     hf download Qwen/Qwen3-TTS-Tokenizer-12Hz --local-dir ~/ComfyUI-models/Qwen3-TTS-Tokenizer-12Hz
     ln -sf ~/ComfyUI-models/Qwen3-TTS-Tokenizer-12Hz ~/ComfyUI/models/Qwen3-TTS/Qwen3-TTS-Tokenizer-12Hz
