@@ -75,7 +75,6 @@ _update_comfyui() {
       "Willie169/ComfyUI-Crystools"
       "Willie169/ComfyUI-Save-Images-as-Video"
       "city96/ComfyUI-GGUF"
-      "smthemex/ComfyUI_YuE"
       "yuvraj108c/ComfyUI-Whisper"
     )
     test -f ~/ComfyUI/user/flash_attn-2.8.3+cu130torch2.13-cp313-cp313-linux_x86_64.whl || wget --tries=100 --retry-connrefused --waitretry=5 -O ~/ComfyUI/user/flash_attn-2.8.3+cu130torch2.13-cp313-cp313-linux_x86_64.whl https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.9.47/flash_attn-2.8.3+cu130torch2.13-cp313-cp313-linux_x86_64.whl
@@ -121,14 +120,8 @@ EOF
     ln -sf ~/ComfyUI-models/vae-text-encorder-for-flux-klein-4b/split_files/vae/flux2-vae.safetensors ~/ComfyUI/models/vae/flux2-vae.safetensors
     hf download Comfy-Org/ace_step_1.5_ComfyUI_files checkpoints/ace_step_1.5_turbo_aio.safetensors --local-dir ~/ComfyUI-models/ace_step_1.5_ComfyUI_files
     ln -sf ~/ComfyUI-models/ace_step_1.5_ComfyUI_files/checkpoints/ace_step_1.5_turbo_aio.safetensors ~/ComfyUI/models/checkpoints/ace_step_1.5_turbo_aio.safetensors
-    hf download m-a-p/YuE2-3B model.safetensors --local-dir ~/ComfyUI-models/YuE2-3B
-    ln -sf ~/ComfyUI-models/YuE2-3B/model.safetensors ~/ComfyUI/models/diffusion_models/yue2_model.safetensors
-    hf download m-a-p/YuE2-Vae model.safetensors --local-dir ~/ComfyUI-models/YuE2-Vae
-    ln -sf ~/ComfyUI-models/YuE2-Vae/model.safetensors ~/ComfyUI/models/vae/yue2_vae.safetensors
-    hf download m-a-p/SheetSage2 model.safetensors --local-dir ~/ComfyUI-models/SheetSage2
-    ln -sf ~/ComfyUI-models/SheetSage2/model.safetensors ~/ComfyUI/models/clip/sheetsage2.safetensors
-    hf download m-a-p/MERT-v2-FullSong model.safetensors --local-dir ~/ComfyUI-models/MERT-v2-FullSong
-    ln -sf ~/ComfyUI-models/MERT-v2-FullSong/model.safetensors ~/ComfyUI/models/clip/mert2_model.safetensors
+    hf download Comfy-Org/YuE2 checkpoints/yue2_3b_int8_convrot.safetensors --local-dir ~/ComfyUI-models/YuE2
+    ln -sf ~/ComfyUI-models/YuE2/checkpoints/yue2_3b_int8_convrot.safetensors ~/ComfyUI/models/checkpoints/yue2_3b_int8_convrot.safetensors
     mkdir -p ~/ComfyUI/models/Qwen3-TTS
     hf download Qwen/Qwen3-TTS-Tokenizer-12Hz --local-dir ~/ComfyUI-models/Qwen3-TTS-Tokenizer-12Hz
     ln -sf ~/ComfyUI-models/Qwen3-TTS-Tokenizer-12Hz ~/ComfyUI/models/Qwen3-TTS/Qwen3-TTS-Tokenizer-12Hz
