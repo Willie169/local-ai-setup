@@ -201,3 +201,10 @@ whisper [args]
 
 My ComfyUI workflows are in [workflows](workflows).
 
+## My ComfyUI Custom Nodes
+
+The following custom nodes of mine are used:
+- [ComfyUI-Crystools](https://Willie169/ComfyUI-Crystools)
+- [ComfyUI-Save-Images-as-Video](https://Willie169/ComfyUI-Save-Images-as-Video)
+- [ComfyUI-Utils-Nodes](https://Willie169/ComfyUI-Utils-Nodes)
+
