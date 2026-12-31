@@ -75,6 +75,7 @@ _update_comfyui() {
       "VykosX/ControlFlowUtils"
       "Willie169/ComfyUI-Crystools"
       "Willie169/ComfyUI-Save-Images-as-Video"
+      "Willie169/ComfyUI-Utils-Nodes"
       "city96/ComfyUI-GGUF"
       "yuvraj108c/ComfyUI-Whisper"
     )
