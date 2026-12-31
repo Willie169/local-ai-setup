@@ -72,6 +72,7 @@ _update_comfyui() {
     git clean -fd
     local repos=(
       "DarioFT/ComfyUI-Qwen3-TTS"
+      "VykosX/ControlFlowUtils"
       "Willie169/ComfyUI-Crystools"
       "Willie169/ComfyUI-Save-Images-as-Video"
       "city96/ComfyUI-GGUF"
