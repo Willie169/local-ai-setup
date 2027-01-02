@@ -8,6 +8,7 @@ RUN echo y | brew install fd ripgrep && brew cleanup
 RUN curl -fsSL https://raw.githubusercontent.com/nvm-sh/nvm/$(curl -fsSL "https://api.github.com/repos/nvm-sh/nvm/releases/latest" | jq -r '.tag_name')/install.sh | bash
 RUN NVM_DIR="$HOME/.nvm" && \. "$NVM_DIR/nvm.sh" && nvm install --lts
 RUN NVM_DIR="$HOME/.nvm" && \. "$NVM_DIR/nvm.sh" && npm install -g --ignore-scripts @earendil-works/pi-coding-agent
+RUN NVM_DIR="$HOME/.nvm" && \. "$NVM_DIR/nvm.sh" && pi install npm:@danielmeneses/pi-llama-swap
 WORKDIR /workspace
 COPY entrypoint.sh /usr/local/bin/
 ENTRYPOINT ["entrypoint.sh"]
