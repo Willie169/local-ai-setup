@@ -204,14 +204,14 @@ whisper [args]
 - [llama-swap](https://github.com/mostlygeek/llama-swap)
 - [ComfyUI](https://github.com/Comfy-Org/ComfyUI)
 
-## My ComfyUI Workflows
-
-My ComfyUI workflows are in [workflows](workflows).
-
 ## My ComfyUI Custom Nodes
 
 The following custom nodes of mine are used:
 - [ComfyUI-Crystools](https://Willie169/ComfyUI-Crystools)
 - [ComfyUI-Save-Images-as-Video](https://Willie169/ComfyUI-Save-Images-as-Video)
 - [ComfyUI-Utils-Nodes](https://Willie169/ComfyUI-Utils-Nodes)
+
+## My ComfyUI Workflows
+
+My ComfyUI workflows are in [workflows](workflows). You can put them to `~/ComfyUI/user/default/workflows` to use it.
 
