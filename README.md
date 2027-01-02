@@ -197,6 +197,13 @@ Run whisper in comfyui conda environment:
 whisper [args]
 ```
 
+## Tools Installed
+
+- [huggingface_hub](https://github.com/huggingface/huggingface_hub)
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- [llama-swap](https://github.com/mostlygeek/llama-swap)
+- [ComfyUI](https://github.com/Comfy-Org/ComfyUI)
+
 ## My ComfyUI Workflows
 
 My ComfyUI workflows are in [workflows](workflows).

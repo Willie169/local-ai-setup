@@ -35,8 +35,6 @@ WantedBy=default.target
 EOF
 systemctl --user daemon-reload
 systemctl --user enable --now llama-swap
-npm i -g --ignore-scripts @earendil-works/pi-coding-agent
-pi install npm:@danielmeneses/pi-llama-swap
 conda create -n comfyui python=3.13 -y
 git clone https://github.com/Comfy-Org/ComfyUI.git
 _update_comfyui
