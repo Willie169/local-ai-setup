@@ -213,5 +213,5 @@ The following custom nodes of mine are used:
 
 ## My ComfyUI Workflows
 
-My ComfyUI workflows are in [workflows](workflows). You can put them to `~/ComfyUI/user/default/workflows` to use it.
+My ComfyUI workflows are in [`ComfyUI/workflows`](ComfyUI/workflows). You can put them to `~/ComfyUI/user/default/workflows` to use it.
 
