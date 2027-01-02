@@ -141,7 +141,7 @@ LOGO=ubuntu-logo
 1. `apt`, `systemd`, and maybe other software normally available on Ubuntu.
 2. `uv`, `conda` ([miniforge](https://github.com/conda-forge/miniforge) recommended), and `brew` installed.
 3. NVIDIA drivers and CUDA installed.
-4. `ffmpeg` installed (`brew install ffmpeg` recommended).
+4. `ffmpeg` installed. If you plan to use Opus, install `ffmpeg` version >=8.1 to avoid [issue 20954](https://code.ffmpeg.org/FFmpeg/FFmpeg/issues/20954), which is not available through `apt` as of the time writing this but available with `brew install ffmpeg`.
 
 Refer to my [ubuntu-setup](https://github.com/Willie169/ubuntu-setup) repo for how to install and configure them.
 
